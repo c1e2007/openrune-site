@@ -196,16 +196,18 @@
 - Bank tabs keep working: tab sizes are repaired and the bank is compacted automatically
 
 ---
-
-## <img src="icons/items/treasure-map.png" alt="" height="24"> Map editor
-
-**🟢 Complete** (tool)
-
-- RSPSi map editor updated for revision 242: it opens, shows and saves 242 maps
+<details>
 
 **Still to do**
-- Pack edited maps into the server build
-
+- <s>Pack edited maps into the server build</s>**No edited maps/custom maps**
+- Security and bugs: the security fixes (::bots still works for every player) and the testing bug list. **Also make bots look more like realistic skilliers, different outfits, *Progressive bots maybe* **
+- Player systems: <s>player trading</s>, <s>the Grand Exchange</s> *Will be going with no trading, ironman only*, clan and friends chat, achievement diaries, clue scrolls, combat achievements, bank PIN, Group Ironman, random events beyond the Genie, and Revenants.
+- Skill gaps: the Lunar spellbook and Magic's utility spells (enchanting, superheat, charge orbs, tele block and more), the Abyss, Blast Furnace, Volcanic Mine, Forestry, Farming's tree, fruit tree, bush and special patches, gnome cooking, decanting, and dragonfire and spirit shields.
+- Skilling minigames: Wintertodt, Tempoross, Guardians of the Rift, Tithe Farm, Pest Control, Fishing Trawler, Hallowed Sepulchre, Mage Training Arena, Mastering Mixology, Shades of Mort'ton, Tears of Guthix and Trouble Brewing.
+- Combat minigames and raids: Chambers of Xeric, Theatre of Blood, the Fight Caves, the Inferno, Fortis Colosseum, Barbarian Assault, Castle Wars, Soul Wars, Last Man Standing, Nightmare Zone, the Duel and PvP Arenas and the Mage Arena.
+- Bosses with no fight yet: Zulrah, Vorkath, Cerberus, Alchemical Hydra, Corp, Dagannoth Kings, Kalphite Queen, Abyssal Sire, Giant Mole, Nex, the Nightmare, Sarachnis, Scorpia, Skotizo, Vet'ion, Grotesque Guardians, Royal Titans, Obor and Bryophyta. The God Wars generals and KBD only have basic attacks.
+- <s>Quests: the quest scripts themselves. They're marked complete on login, but most members' quests, plus 6 F2P ones like Dragon Slayer I, aren't built.</s>*not doing quests*
+Areas and travel: most of Kandarin, Morytania, Tirannwn, the Fremennik lands, Kourend and Fossil Island, plus Lunar teleports and gnome balloons.</details>
 ---
 
 <p align="center"><sub>Skill and item icons are © Jagex Ltd, taken from RuneLite and osrsreboxed-db. Not affiliated with or endorsed by Jagex.</sub></p>
